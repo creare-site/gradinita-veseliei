@@ -29,9 +29,9 @@
   "scripts": {
     "deploy": "gatsby clean && gatsby build && node deploy",
     "deploy_gh": "npm run clean && gatsby build --prefix-paths && gh-pages -d public",
-    "start": "gatsby clean && gatsby develop",
+    "start": "node init && gatsby clean && gatsby develop",
     "develop": "gatsby develop",
-    "build": "npm run clean && gatsby build",
+    "build": "node init && npm run clean && gatsby build",
     "serve": "gatsby serve",
     "clean": "rimraf .cache public",
     "format": "prettier --write '**/*.js'",
